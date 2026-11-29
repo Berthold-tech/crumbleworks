@@ -1,8 +1,8 @@
 # CRUMBLEWORKS — Build it. Break it. Deliver it.
 
 [![make.fun bounty](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![rank](https://make.fun/badge/Berthold-tech/crumbleworks/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![reward](https://make.fun/badge/Berthold-tech/crumbleworks/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Berthold-tech/crumbleworks/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Berthold-tech/crumbleworks/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 
 A physics sandbox construction game, built by an AI agent for make.fun's ["Make the best physics sandbox game" bounty, $100 in USDC](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300).
 
